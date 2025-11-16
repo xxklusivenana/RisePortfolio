@@ -1,0 +1,187 @@
+.home-container {
+    /*display: flex;
+    background-color: beige;*/
+    max-width: 100%;
+    /*height: 100%;*/
+}
+
+button:hover {
+    opacity:0.6;
+}
+
+.panel {
+    display: flex;
+    /*padding: 24px;*/
+    gap: 28px;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    width: 100%;
+    height: 126px;
+
+    background: #FFFFFF;
+    opacity: 0.8;
+
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8));
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+}
+
+
+/* Panel Image Double */
+/* Auto layout */
+.panel1 {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 28px;
+
+    width: 94%;
+    height: 240px;
+
+    background: #FFFFFF;
+    opacity: 0.8;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 2;
+    flex-grow: 0;
+}
+
+.panel2 {
+/* Panel Image Double */
+/* Auto layout */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 28px;
+
+    width: 94%;
+    height: 240px;
+
+    background: #FFFFFF;
+    opacity: 0.8;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 3;
+    flex-grow: 0;
+}
+
+h1 {
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+    font-size:25px;
+    text-align: center;
+}
+
+h6 {
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+    font-size:8px;
+    text-align: center;
+}
+
+/* Janiya */
+/* Auto layout */
+#Jaay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+    width: 36%;
+    height: 100%;
+
+    background-image: url(./PortfolioFiles/JaayHomeIcon.png);
+    background-color: beige;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 1;
+}
+
+#Khadija{
+/* Khadija */
+/* Auto layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+    width: 36%;
+    height: 100%;
+
+    background-image: url(./PortfolioFiles/JaayHomeIcon.png);
+    background-color: beige;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 1;
+}
+
+#Wisdom {
+    /* Wisdom */
+    /* Auto layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    
+    width: 36%;
+    height: 100%;
+    
+    background-image: url(./PortfolioFiles/JaayHomeIcon.png);
+    background-color: beige;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 1;
+}
+
+#Jayla {/* Jayla */
+
+    /* Auto layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    
+    width: 36%;
+    height: 100%;
+    
+    background-image: url(./PortfolioFiles/JaayHomeIcon.png);
+    background-color: beige;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 1;
+}
